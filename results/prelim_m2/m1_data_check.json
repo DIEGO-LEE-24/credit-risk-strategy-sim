@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "run_at": "2026-11-27T19:35:50+09:00",
+    "command": "python.exe src\\check_data.py",
+    "python": "3.12.3",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "3.1.1",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "xlrd": "2.0.2",
+      "catboost": "1.2.10"
+    },
+    "test_size": 0.2,
+    "test_split_seed": 0,
+    "val_size_of_rest": 0.25
+  },
+  "n_rows": 30000,
+  "n_cols_total": 25,
+  "n_features": 23,
+  "features": [
+    "LIMIT_BAL",
+    "SEX",
+    "EDUCATION",
+    "MARRIAGE",
+    "AGE",
+    "PAY_0",
+    "PAY_2",
+    "PAY_3",
+    "PAY_4",
+    "PAY_5",
+    "PAY_6",
+    "BILL_AMT1",
+    "BILL_AMT2",
+    "BILL_AMT3",
+    "BILL_AMT4",
+    "BILL_AMT5",
+    "BILL_AMT6",
+    "PAY_AMT1",
+    "PAY_AMT2",
+    "PAY_AMT3",
+    "PAY_AMT4",
+    "PAY_AMT5",
+    "PAY_AMT6"
+  ],
+  "default_rate": 0.2212,
+  "n_default": 6636,
+  "missing_cells": 0,
+  "id_unique": true,
+  "duplicates": {
+    "rows_dup_excluding_id_incl_target": 70,
+    "rows_dup_on_features": 108,
+    "rows_dup_on_features_with_conflicting_target": 46,
+    "dup_rows_with_all_bill_and_pay_amounts_zero": 97,
+    "test_rows_whose_features_also_appear_in_train_val_pool": 20
+  },
+  "leakage": {
+    "target_in_features": false,
+    "id_in_features": false,
+    "top5_single_feature_auroc": [
+      [
+        "PAY_0",
+        0.68971016999203
+      ],
+      [
+        "PAY_2",
+        0.638553405629945
+      ],
+      [
+        "PAY_3",
+        0.6243457965191499
+      ],
+      [
+        "LIMIT_BAL",
+        0.6178026426698922
+      ],
+      [
+        "PAY_AMT1",
+        0.611317021060102
+      ]
+    ],
+    "features_with_single_auroc_ge_0.95": [],
+    "id_vs_target_auroc": 0.490296265492039,
+    "time_note": "변수는 2005년 4~9월 상환상태·청구액·납부액, 타깃은 2005년 10월 불이행 — 타깃 시점 이후 변수 없음(UCI 설명 기준)"
+  },
+  "split": {
+    "n_test": 6000,
+    "n_rest": 24000,
+    "test_default_rate": 0.22116666666666668,
+    "overlap_count_by_seed(train∩test + val∩test + train∩val)": {
+      "42": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0,
+      "48": 0,
+      "49": 0,
+      "50": 0,
+      "51": 0,
+      "52": 0,
+      "53": 0,
+      "54": 0,
+      "55": 0,
+      "56": 0,
+      "57": 0,
+      "58": 0,
+      "59": 0,
+      "60": 0,
+      "61": 0,
+      "62": 0,
+      "63": 0
+    }
+  },
+  "category_codes": {
+    "SEX": [
+      1,
+      2
+    ],
+    "EDUCATION": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "MARRIAGE": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "PAY_0": [
+      -2,
+      -1,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  }
+}
