@@ -1,0 +1,3 @@
+metric,ranking,n_seeds
+auroc,C>B>A,22
+ks,C>B>A,22

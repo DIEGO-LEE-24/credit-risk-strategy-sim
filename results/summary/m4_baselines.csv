@@ -1,0 +1,7 @@
+policy,L,n_eval,n_approved,approval_rate,approved_default_rate,profit
+approve_all,3,6000,6000,1.0,0.22116666666666668,0.11533333333333333
+reject_all,3,6000,0,0.0,,0.0
+approve_all,5,6000,6000,1.0,0.22116666666666668,-0.327
+reject_all,5,6000,0,0.0,,0.0
+approve_all,10,6000,6000,1.0,0.22116666666666668,-1.4328333333333334
+reject_all,10,6000,0,0.0,,0.0

@@ -1,0 +1,59 @@
+{
+  "run_at": "2026-11-27T20:20:18+09:00",
+  "command": "python.exe src\\experiment.py --seeds 42-63 --out results\\seeds22",
+  "python": "3.12.3",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "xlrd": "2.0.2",
+    "catboost": "1.2.10"
+  },
+  "test_split": "StratifiedGroupKFold(n_splits=5, shuffle=True, random_state=0) fold 0",
+  "rest_split": "StratifiedGroupKFold(n_splits=8, shuffle=True, random_state=seed): fold0=es, fold1=cal, rest=train",
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63
+  ],
+  "n_test": 6000,
+  "logistic_params": {
+    "C": 1.0,
+    "solver": "lbfgs",
+    "max_iter": 5000
+  },
+  "catboost_params": {
+    "iterations": 2000,
+    "learning_rate": 0.05,
+    "depth": 6,
+    "loss_function": "Logloss",
+    "eval_metric": "Logloss",
+    "od_type": "Iter",
+    "od_wait": 100,
+    "use_best_model": true,
+    "thread_count": 4,
+    "verbose": 0,
+    "allow_writing_files": false
+  }
+}

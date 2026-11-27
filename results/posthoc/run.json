@@ -1,0 +1,18 @@
+{
+  "run_at": "2026-11-27T20:24:39+09:00",
+  "command": "python.exe src\\diagnose.py --seeds 42-63 --out results\\posthoc",
+  "python": "3.12.3",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "xlrd": "2.0.2",
+    "catboost": "1.2.10"
+  },
+  "test_split": "StratifiedGroupKFold(n_splits=5, shuffle=True, random_state=0) fold 0",
+  "rest_split": "StratifiedGroupKFold(n_splits=8, shuffle=True, random_state=seed): fold0=es, fold1=cal, rest=train",
+  "seeds": "42-63",
+  "note": "사후 분석 · 사전 설계 밖"
+}

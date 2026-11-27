@@ -1,0 +1,43 @@
+{
+  "run_at": "2026-11-27T20:20:31+09:00",
+  "command": "python.exe src\\summarize.py",
+  "python": "3.12.3",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "xlrd": "2.0.2",
+    "catboost": "1.2.10"
+  },
+  "test_split": "StratifiedGroupKFold(n_splits=5, shuffle=True, random_state=0) fold 0",
+  "rest_split": "StratifiedGroupKFold(n_splits=8, shuffle=True, random_state=seed): fold0=es, fold1=cal, rest=train",
+  "src": "results/seeds22",
+  "boot_reps": 10000,
+  "boot_seed": 20261127,
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63
+  ]
+}

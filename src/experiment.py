@@ -148,8 +148,10 @@ def main() -> int:
             pd.concat(frames, ignore_index=True).to_csv(out / f"{names.get(k, k)}.csv", index=False)
     base = []
     for L in LOSSES:
-        base.append({"policy": "approve_all", "L": L, **summarize_approval(y[test_idx], np.ones(len(test_idx), bool), Ls=[L])})
-        base.append({"policy": "reject_all", "L": L, **summarize_approval(y[test_idx], np.zeros(len(test_idx), bool), Ls=[L])})
+        for policy, mask in [("approve_all", np.ones(len(test_idx), bool)), ("reject_all", np.zeros(len(test_idx), bool))]:
+            s = summarize_approval(y[test_idx], mask, Ls=[L])
+            s["profit"] = s.pop(f"profit_L{L}")
+            base.append({"policy": policy, "L": L, **s})
     pd.DataFrame(base).to_csv(out / "baselines.csv", index=False)
     write_json(out / "run.json", run_metadata({"seeds": seeds, "n_test": int(len(test_idx)),
                                                "logistic_params": LR_PARAMS, "catboost_params": CB_PARAMS}))
